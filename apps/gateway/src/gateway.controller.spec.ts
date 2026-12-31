@@ -4,7 +4,6 @@ import { GatewayService } from './gateway.service';
 //
 describe('GatewayController', () => {
   let gatewayController: GatewayController;
-  //
   beforeEach(async () => {
     const app: TestingModule = await Test.createTestingModule({
       controllers: [GatewayController],
